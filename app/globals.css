@@ -18,3 +18,23 @@ h1 {
   font-size: clamp(2rem, 6vw, 4.5rem);
   line-height: 1.2;
 }
+
+main {
+  max-width: 720px;
+}
+
+.description {
+  margin: 24px 0 0;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  line-height: 1.5;
+}
+
+.total {
+  margin: 32px 0 16px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+a {
+  color: #0969da;
+}
