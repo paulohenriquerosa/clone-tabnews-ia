@@ -4,13 +4,18 @@ export const metadata = {
   title: "Em construção | TabNews",
 };
 
+export const revalidate = 60;
+
 const TABNEWS_URL = "https://www.tabnews.com.br";
 
 async function getTotalContents() {
   try {
     const response = await fetch(
       `${TABNEWS_URL}/api/v1/contents?per_page=1&strategy=new`,
-      { cache: "no-store" },
+      {
+        next: { revalidate },
+        signal: AbortSignal.timeout(5000),
+      },
     );
 
     if (!response.ok) return null;
