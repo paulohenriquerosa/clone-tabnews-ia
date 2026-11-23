@@ -9,7 +9,12 @@ body {
   align-items: center;
   justify-content: center;
   padding: 0 16px;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
   text-align: center;
 }
 

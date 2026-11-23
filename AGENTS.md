@@ -9,13 +9,21 @@
 - **Next.js** usando o **App Router** (diretório `app/`)
 - **React**
 - **JavaScript** (sem TypeScript)
+- **ESLint** (flat config em `eslint.config.mjs`, com `eslint-config-next/core-web-vitals`)
+- **Prettier** (configuração padrão, integrado ao ESLint via `eslint-config-prettier`)
 
 ## Comandos
 
 - `npm run dev`: servidor de desenvolvimento
 - `npm run build`: build de produção
 - `npm start`: servidor de produção (requer build)
+- `npm run lint`: verifica o código com o ESLint
+- `npm run format`: formata os arquivos com o Prettier
+- `npm run format:check`: verifica a formatação sem alterar arquivos
 
 ## Convenções
 
 - Idioma do projeto (commits, textos, documentação): **português**.
+- Versões exatas nas dependências (instale com `--save-exact`).
+- Antes de concluir uma alteração, rode `npm run lint` e `npm run format`.
+- `.agents`, `.claude` e `skills-lock.json` ficam fora do Prettier (veja `.prettierignore`): são skills de terceiros e não devem ser reformatadas.
