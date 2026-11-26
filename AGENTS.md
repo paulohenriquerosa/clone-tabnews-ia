@@ -11,6 +11,7 @@
 - **JavaScript** (sem TypeScript)
 - **ESLint** (flat config em `eslint.config.mjs`, com `eslint-config-next/core-web-vitals`)
 - **Prettier** (configuração padrão, integrado ao ESLint via `eslint-config-prettier`)
+- **Husky** + **lint-staged**: hook de `pre-commit` (`.husky/pre-commit`) que roda o ESLint e o `prettier --check` apenas nos arquivos em stage (configuração em `.lintstagedrc.json`). O commit é bloqueado se houver erro de lint, aviso de lint ou arquivo fora da formatação.
 
 ## Comandos
 
