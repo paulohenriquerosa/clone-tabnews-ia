@@ -7,10 +7,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="pt-BR">
-      <body>
-        <a href="/">Início</a>
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
