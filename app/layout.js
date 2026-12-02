@@ -1,8 +1,8 @@
-import "./globals.css";
+import './globals.css'
 
 export const metadata = {
-  title: "Paulo Henrique Rosa",
-};
+    title: 'Paulo Henrique Rosa'
+}
 
 export default function RootLayout({ children }) {
   return (
