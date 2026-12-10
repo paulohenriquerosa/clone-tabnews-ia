@@ -62,7 +62,18 @@ function killGroup(server, signal) {
   }
 }
 
+// Sobe o PostgreSQL local (infra/compose.yaml) e espera o healthcheck passar.
+function startDatabase() {
+  execFileSync(
+    "docker",
+    ["compose", "-f", "infra/compose.yaml", "up", "-d", "--wait"],
+    { stdio: "inherit" },
+  );
+}
+
 export default async function setup(project) {
+  startDatabase();
+
   execFileSync(process.execPath, [NEXT_BIN, "build"], { stdio: "inherit" });
 
   const port = await getFreePort();
