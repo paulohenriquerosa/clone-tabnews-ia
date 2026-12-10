@@ -26,3 +26,7 @@ test("GET /api/v1/status retorna 200 com o status do banco de dados", async () =
   });
   expect(body.dependencies.database.version).toBe("19.0");
 });
+
+test("GET /api/v1/status responde", async () => {
+  await fetch(`${baseUrl}/api/v1/status`);
+});
